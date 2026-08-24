@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans',
+             Arial, sans-serif;
+        }
+        article{
+            color:red;
+            background-color:lightgreen;
+        }
+        /* class selector */
+         .first{                                                        /*div */
+            color:blue;
+        }
+       
+        /* id selector */
+        #second{
+            color:brown
+        }
+        /* descendant selector */
+        div p{
+            color:pink;
+        }
+        /* DIRECT DESCENDANT SELECTOR */
+        div.third>p{
+            background-color:aqua;
+        }
+        /* for 2 line only
+        h6+p{
+            color:orange;
+        } */
+        h6~p{
+            color:green;
+        }
+
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1 style = "color:red">this is my text content</h1>
+    <p style = "color:green;background: lightcoral ">  this is my paragraph</p>
+    <article>this is my article</article>
+    <div class="first">this is my first class
+
+    </div>
+    <div id ="second">this is my second id</div>
+    <div><p>this is a paragraph inside a div</p></div>
+      <!-- direct descendant -->
+    <div class = "third">
+        <p>this is a paragraph inside the third div</p>
+        <!-- descendant -->
+        <div>
+            <p>this is second child of div with class third</p>       
+        </div>
+        <div classc="external">
+            this is a div element inside external class
+
+        </div>
+
+        <h6>THIS IS A HEADING</h6>
+        <P>This is a paragraph below the heading</P>
+        <p>this is a paragraph after two headings</p>
+
+</body>
+</html>

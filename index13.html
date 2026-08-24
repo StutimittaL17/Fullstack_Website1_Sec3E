@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100vh;
+            height: 100vh;
+        }
+
+        div {
+            border: 2px solid black;
+            font-size: 2rem;
+        }
+
+        
+
+        .box1 {
+            background-color: rgb(203, 224, 224);
+            width: 100%;
+
+            display: grid;
+            gap: 5px;
+
+            grid-template-columns:
+                repeat(auto-fill, minmax(200px, 1fr));
+        }
+
+        /* ---------- BOX 2 : AUTO-FIT ---------- */
+
+        .box2 {
+            background-color: rgb(203, 224, 224);
+            width: 100%;
+
+            display: grid;
+            gap: 5px;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+        }
+    </style>
+</head>
+<body>
+    <div class="box1">
+        <div class="box">react</div>
+        <div class="box">css</div>
+        <div class="box">html</div>
+    </div>
+    <div class="box2">
+        <div class="box">react</div>
+        <div class="box">css</div>
+        <div class="box">html</div>
+    </div>
+</body>
+</html>

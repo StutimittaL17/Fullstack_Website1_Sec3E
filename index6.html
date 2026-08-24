@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+        .container {
+            border: 5px solid black;
+            height: 2000 px;
+        }
+        img{
+            height: 300px;
+            width: 300px;
+        }
+        .first{
+            position: static;
+            top: 20;
+            left: 10;
+        }
+        .second{
+            position: relative;
+            top: 20px;
+            left: 30px;
+        }
+        .third{
+            position: absolute;
+            top: 20px;
+            left: 30px;
+        }
+        .fourth{
+            position: fixed;
+            top: 20px;
+            left: 30px;
+        }
+        .fifth{
+            position: sticky;
+            top: 50px;
+            left: 50px;
+        }
+        .container2{
+            border: 5px solid red;
+            height: 2000px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="istockphoto-482557081-1024x1024.jpg" alt="image 1" class="first">
+        <img src="Screenshot 2025-08-19 155838.png" alt="image 2" class="second">
+        <img src="naveen-kashyap-ZCPFZTBYBIY-unsplash.jpg" alt="image 3" class="third">
+        <img src="istockphoto-1215274990-1024x1024.jpg" alt="image 4" class="fourth">
+        <img src="ravi-sharma-fyV0DDeyyho-unsplash.jpg" alt="image 5" class="fifth">
+
+    </div>
+    <div class="container2">
+        this is container inside 
+    </div>
+    
+</body>
+</html>

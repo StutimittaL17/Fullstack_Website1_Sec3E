@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition Property</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .box{
+            width: 450px;
+            height: 100px;
+            background-color: blue;
+            transition: background-color 0.5s ease, transform 0.5s ease;
+            margin: 50px auto;
+        }
+        .box:hover{
+            background-color: red;
+            transform: scale(1.5);
+        }
+        .botton{
+            padding: 10px 15px;
+            background-color: blue;
+            color: white;
+            transition-property: background-color;
+            transition-duration: 2s;
+        }
+        .botton:hover{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        I am learning transition properties in CSS. When you hover over me, I will change color and scale up smoothly!
+    </div>
+    <div class="botton">Click me</div>
+</body>
+</html>
